@@ -24,8 +24,19 @@
   
 
  
-
-
+- name: "Gajendra-Pratap Singh" 
+  photo: "/img/people/Gajendra.JPG" 
+  alias: "Gajendra-Pratap Singh"  
+  email: "g.p.singh @ bham.ac.uk"  
+  description: "Gajendra brings interdisciplinary expertise and a passion for developing innovative optical sensing and miniaturized Raman spectroscopic technology to the group.
+  Following his PhD at ICFO, Spain, where he specialised in optical tweezers integrated with confocal Raman spectroscopy, he went on to pursue postdoctoral research at the Massachusetts 
+  Institute of Technology (MIT), USA. During his time at MIT, he focused on developing advanced Raman spectroscopy systems for non-invasive glucose monitoring, atherosclerotic plaque diagnosis,
+  breast cancer detection and quantitative analyte analysis in microbioreactors. He has extensive experience in designing and miniaturising portable, wearable, and fibre-optic based Raman, fluorescence, 
+  and infrared spectroscopy systems for diverse applications, including microfluidics, robotic surgery, plant stress monitoring, gut microbiome analysis and Alzheimer's disease detection. 
+  His broader research interests include quantitative bioanalyte prediction, multispectral data analysis, and the integration of deep learning and artificial intelligence (AI) techniques to 
+  enhance spectroscopic data processing and interpretation. Alongside his technical and research expertise, Gajendra brings valuable experience in technology translation, stakeholder engagement and the 
+  organisation of scientific outreach activities."
+  
 
 
 
