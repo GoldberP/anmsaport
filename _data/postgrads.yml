@@ -1,3 +1,40 @@
+- name: "Tatiana-Martins Costa" 
+  photo: "/img/people/Tatiana.png" 
+  alias: "Tatiana Martins Costa"  
+  email: "txm664 @ student.bham.ac.uk"  
+  description: "Tatiana completed her integrated master's at the University of Manchester, reading Biomedical Science for three years before undertaking her master's year in 
+  Maternal and Fetal Health at St Mary's Hospital. Her research there investigated protein function within the window of implantation, the narrow period in which the endometrium
+  becomes receptive to an embryo, a stage that had not previously been characterised in this way. Her findings now underpin ongoing work at St Mary's, where they are being used to 
+  support funding applications for further research in this newly opened area. She joined Prof. Goldberg Oppenheimer's group in 2026 to undertake a PhD in Chemical Engineering, 
+  developing microfluidic devices for the diagnosis of debilitating disease. Her research interests lie in women's reproductive health, particularly gynaecological cancers and endometriosis, 
+  conditions that remain persistently difficult to diagnose early."
+  
+
+- name: "Carl-Witthoft" 
+  photo: "/img/people/Carl W.png" 
+  alias: "Carl Witthoft"  
+  email: "cxw1103 @ student.bham.ac.uk"  
+  description: "After graduating with a BSc in Chemistry from the Technical University of Munich (TUM), he completed a Master’s degree (TUM) specialising in analytical and inorganic chemistry, 
+  with an emphasis on environmental and medicinal chemistry.  For his Master’s thesis, he joined the Laboratory of Biosensors and Bioelectronics at ETH Zurich in collaboration with ETH spin-off 
+  Hemetron, where he began working on point-of-care and point-of-need diagnostics. His research involved developing a quantitative C-reactive protein (CRP) assay using functionalised magnetic and
+  gold nanoparticles. He investigated particle functionalisation and assay optimisation and evaluated the assay over a clinically relevant range of CRP concentrations in blood. The assay combined 
+  CRP-specific binding with electrochemical detection using anodic stripping voltammetry. Through this work, he gained practical experience in lateral-flow assays, electrochemical prototyping, 
+  test-strip fabrication, 3D-printed device development and Python. This experience sparked his interest in translating fundamental research into accessible, clinically relevant diagnostic technologies. 
+  In October 2026, he began a PhD in Chemical Engineering in Prof. Pola Goldberg Oppenheimer’s ANMSA group at the University of Birmingham, focusing on advanced miniaturised device technologies for 
+  diagnosing detrimental diseases."
+  
+
+- name: "Hemanathan-Balaji" 
+  photo: "/img/people/Hema.HEIC" 
+  alias: "Hemanathan Balaji"  
+  email: "hxb698 @ student.bham.ac.uk"  
+  description: "Hemanathan is an experimental physicist specialising in SERS substrate fabrication and optimisation. He holds an MSc in Physics from the University of Hyderabad, India (2023-2025),
+  and a BSc in Physics from RKMVC Chennai, India (2020-2023). During his bachelor's, he developed a Raspberry Pi Pico-based portable oscilloscope and laboratory instruments, including a calorimeter 
+  and Melde's string apparatus. For his master's thesis, he developed a low-cost portable Raman spectrometer based on a Raspberry Pi 4 and fabricated metal-semiconductor hybrid SERS substrates,
+  achieving a detection limit of 10⁻¹⁴ mol L⁻¹ for crystal violet. Following his master's, he worked as a Project Associate on an ANRF-funded programme at the University of Hyderabad, investigating 
+  SERS and electrochemical detection of dengue virus. He is particularly interested in developing miniaturised Raman systems for SERS-based point-of-care diagnostics. In 2026, he joined the ANMSA 
+  group as a PhD researcher under the supervision of Professor Pola Goldberg Oppenheimer, focusing on the development of diagnostic technologies for traumatic brain injury."
+  
 
 - name: "Kieran-Clark" 
   photo: "/img/people/Kieran.jpg" 
